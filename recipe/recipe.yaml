@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.27.0"
+  version: "0.27.2"
 
 package:
   name: secs2r
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/secs2r/secs2r-${{ version }}.tar.gz
-  sha256: 582154a545e4eccc204ade66f85b2679f6d590c2567ea4b9b47201c94cc6e39a
+  sha256: 9e7b3db753ae823c0b8c8057332c8afd8993ae966398e4d847f0a60415a22fc5
 
 build:
   number: 0
